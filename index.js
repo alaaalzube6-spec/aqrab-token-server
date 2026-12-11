@@ -33,6 +33,15 @@ app.get("/rtc-token", (req, res) => {
   return res.json({ token, channelName, uid });
 });
 
+app.get("/version.json", (req, res) => {
+  res.json({
+    latestVersionCode: 2,
+    latestVersionName: "1.1",
+    changelog: "- Improved unread messages counter\n- Added contact info and verification code\n- Added online update check",
+    downloadUrl: "https://aqrab-token-server.onrender.com/aqrab-v1.1.apk"
+  });
+});
+
 app.listen(PORT, () => {
   console.log(`Aqrab Agora token server running on port ${PORT}`);
 });
