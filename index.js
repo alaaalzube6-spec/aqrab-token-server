@@ -1,4 +1,6 @@
 const express = require("express");
+const fs = require("fs");
+const path = require("path");
 const { RtcTokenBuilder, RtcRole } = require("agora-token");
 
 const app = express();
@@ -34,12 +36,13 @@ app.get("/rtc-token", (req, res) => {
 });
 
 app.get("/version.json", (req, res) => {
-  res.json({
-    latestVersionCode: 2,
-    latestVersionName: "1.1",
-    changelog: "- Improved unread messages counter\n- Added contact info and verification code\n- Added online update check",
-    downloadUrl: "https://aqrab-token-server.onrender.com/aqrab-v1.1.apk"
-  });
+  try {
+    const filePath = path.join(__dirname, "version.json");
+    const data = JSON.parse(fs.readFileSync(filePath, "utf8"));
+    res.json(data);
+  } catch (err) {
+    res.status(500).json({ error: "Failed to read version.json" });
+  }
 });
 
 app.listen(PORT, () => {
