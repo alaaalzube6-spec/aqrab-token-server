@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 3,
-  "latestVersionName": "1.3",
+  "latestVersionCode": 4,
+  "latestVersionName": "1.4",
   "changelog": "مشاركة الموقع الجغرافي، تسجيل الرسائل الصوتية، الإيموجي، تحديد الرسائل والدردشات، وحماية خصوصيتك.",
-  "downloadUrl": "https://github.com/alaaalzube6-spec/aqrab-token-server/releases/download/1.3/aqrab-v1.3.apk",
-  "sha256": "ضع_هنا_بصمة_SHA256_الكاملة_64_حرف"
+  "downloadUrl": "https://github.com/alaaalzube6-spec/aqrab-token-server/releases/download/1.4/aqrab-v1.4.apk",
+  "sha256": "5232b24534fb784a9fb9dc2a1840dc2c746f2e57c0d73dab24f026e5a98dc845"
 }
