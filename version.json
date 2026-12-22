@@ -1,7 +1,7 @@
 {
   "latestVersionCode": 5,
   "latestVersionName": "1.5",
-  "changelog": "إصلاح ظهور فيديو الطرف الآخر في مكالمات Agora بدون قلب الكاميرا وتحسينات عامة.",
+  "changelog": "إصلاح ظهور فيديو الطرف الآخر في مكالمات Agora بدون قلب الكاميرا والشبكات العامة",
   "downloadUrl": "https://github.com/alaaalzube6-spec/aqrab-token-server/releases/download/1.5/aqrab-v1.5.apk",
-  "sha256": "5232b24534fb784a9fb9dc2a1840dc2c746f2e57c0d73dab24f026e5a98dc845"
+  "sha256": "041feacf5af0597ce3ab20027fbae2ca99f257b4a76a638220183a0558beb1a9"
 }
